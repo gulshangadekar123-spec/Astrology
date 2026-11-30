@@ -1,0 +1,2 @@
+# Astrology
+Retractable astrology knowledge
